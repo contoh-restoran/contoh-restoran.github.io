@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Math'am Restaurant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Lato', sans-serif;
+            margin: 0;
+            background-color: #111;
+            color: #fff;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Playfair Display', serif;
+        }
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background-color: rgba(0,0,0,0.5);
+        }
+        .navbar h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+        .hero {
+            background-color: #0a0a0a; /* Dark background for elegance */
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        .hero h2 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+        .hero p {
+            font-size: 24px;
+            margin-bottom: 40px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 15px 30px;
+            background-color: #c4a381;
+            color: #000;
+            text-decoration: none;
+            font-size: 18px;
+            border-radius: 5px;
+        }
+        .about, .gallery, .reservation {
+            padding: 50px;
+            text-align: center;
+        }
+        .about h2, .gallery h2, .reservation h2 {
+            font-size: 36px;
+            margin-bottom: 40px;
+        }
+        .about p {
+            max-width: 800px;
+            margin: 0 auto 20px auto;
+            line-height: 1.6;
+        }
+        .gallery-images {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .gallery-item {
+            width: 30%;
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 250px; /* Fixed height for gallery images */
+            object-fit: cover; /* Ensures images cover the area without distortion */
+            border-radius: 5px;
+        }
+        .gallery-item p {
+            margin-top: 10px;
+            font-style: italic;
+        }
+        .reservation {
+            background-color: #000;
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <h1>El Math'am Restaurant</h1>
+    </div>
+    <div class="hero">
+        <h2>Experience Luxury Dining</h2>
+        <p>A 5-star culinary journey in the heart of Europe.</p>
+        <a href="https://wa.me/6281234567890" class="btn">Make a Reservation</a>
+    </div>
+    <div class="about">
+        <h2>About El Math'am</h2>
+        <p>El Math'am is more than just a restaurant; it is a destination for those who appreciate the finer things in life. Nestled in a historic building in one of Europe's most enchanting cities, our restaurant offers a unique dining experience that combines classic European cuisine with a modern twist. Our commitment to excellence has earned us five Michelin stars, a testament to our passion for food and hospitality.</p>
+        <p>Our head chef, Jean-Luc Moreau, is a culinary visionary with over 20 years of experience in the world's most prestigious kitchens. He and his team are dedicated to sourcing the freshest local ingredients to create dishes that are both innovative and timeless. At El Math'am, every meal is a celebration of flavor, artistry, and the joy of sharing good food with good company.</p>
+    </div>
+    <div class="gallery">
+        <h2>Our Ambiance</h2>
+        <div class="gallery-images">
+            <div class="gallery-item">
+                <img src="gambar/best-3-michelin-starred-restaurants-alleno-min-png.png" alt="Restaurant Image 1">
+                <p>The exquisite interior of our main dining hall.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="gambar/michelin-star-restaurants-france-la-vague-dor-min.jpg" alt="Restaurant Image 2">
+                <p>A glimpse of our intimate and romantic setting.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="gambar/Spain-Barcelona-Hotel-Casa-Fuster-111-e1679672986349.jpg" alt="Restaurant Image 3">
+                <p>The stunning architecture of our historic building.</p>
+            </div>
+        </div>
+    </div>
+    <div class="reservation">
+        <h2>Reserve Your Table</h2>
+        <a href="https://wa.me/6281234567890" class="btn">Contact Us on WhatsApp</a>
+    </div>
+</body>
+</html>
